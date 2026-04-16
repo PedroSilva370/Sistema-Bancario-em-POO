@@ -1,4 +1,4 @@
-```markdown
+
 # Banking System (Python)
 
 ## Overview
@@ -97,4 +97,4 @@ This project demonstrates:
 Pedro Gaudencio
 
 Developed as part of studies with Digital Innovation One (DIO).
-```
+
